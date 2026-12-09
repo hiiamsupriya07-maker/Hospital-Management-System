@@ -121,7 +121,8 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 # Diagram
 
-<img width="379" height="245" alt="Screenshot 2026-11-24 171818" src="https://github.com/user-attachments/assets/7ca55575-3042-46d9-b4d5-88842e51d66f" />
+<img width="1041" height="552" alt="image" src="https://github.com/user-attachments/assets/ff50c8de-530b-4ec5-a053-5df596115d2a" />
+
 
 
 
